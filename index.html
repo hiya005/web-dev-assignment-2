@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Async Weather Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1> Async Weather Tracker</h1>
+
+<div class="container">
+
+    
+    <div class="box">
+        <h3>Search City</h3>
+        <input type="text" id="searchCity" placeholder="Enter city">
+        <button onclick="fetchWeather()">Search</button>
+
+        <h4>Search History</h4>
+        <div id="searchHistory"></div>
+    </div>
+
+
+    <div class="box weather-box">
+        <h3>Weather Info</h3>
+
+        
+        <div id="errorMsg" class="error-text" style="display:none;">
+            City not found
+        </div>
+
+        
+        <div id="weatherContent">
+            <div class="weather-row">
+                <span class="label">City</span>
+                <span id="cityName" class="value">-</span>
+            </div>
+
+            <div class="weather-row">
+                <span class="label">Temp</span>
+                <span id="temperature" class="value">-</span>
+            </div>
+
+            <div class="weather-row">
+                <span class="label">Weather</span>
+                <span id="weatherType" class="value">-</span>
+            </div>
+
+            <div class="weather-row">
+                <span class="label">Humidity</span>
+                <span id="humidityLevel" class="value">-</span>
+            </div>
+
+            <div class="weather-row">
+                <span class="label">Wind</span>
+                <span id="windSpeed" class="value">-</span>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+<div class="console">
+    <h3>Console – Event Loop</h3>
+    <pre id="log"></pre>
+</div>
+
+<p class="footer">Made by Hiya </p>
+
+<script src="script.js"></script>
+</body>
+</html>
