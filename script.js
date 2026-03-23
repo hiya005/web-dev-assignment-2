@@ -39,7 +39,8 @@ async function fetchWeather() {
             haze: "clouds.jpg",
             fog: "clouds.jpg",
             smoke: "clouds.jpg",
-            dust: "clouds.jpg"
+            dust: "clouds.jpg",
+            snow: "snow.gif"
         };
 
         const bgImage = weatherBackgrounds[condition] || "default.gif";
