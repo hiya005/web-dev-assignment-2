@@ -14,7 +14,7 @@ async function fetchWeather() {
 
     try {
         const response = await fetch(
-            `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=195f92a4c09e7551dc56d61b65e51210&units=metric`
+            `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric`
         );
         const data = await response.json();
         console.log(data);
@@ -33,13 +33,13 @@ async function fetchWeather() {
             clear: "sunny.gif",
             rain: "rain.gif",
             clouds: "clouds.jpg",
-            drizzle: "drizzle.gif",
+            drizzle: "rain.gif",
             thunderstorm: "storm.gif",
             mist: "mist.gif",
-            haze: "haze.jpg",
-            fog: "mist.gif",
-            smoke: "smoke.gif",
-            dust: "dust.gif"
+            haze: "clouds.jpg",
+            fog: "clouds.jpg",
+            smoke: "clouds.jpg",
+            dust: "clouds.jpg"
         };
 
         const bgImage = weatherBackgrounds[condition] || "default.gif";
